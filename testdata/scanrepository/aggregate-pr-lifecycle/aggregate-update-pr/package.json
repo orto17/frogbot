@@ -9,7 +9,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "mpath": "0.7.0",
+    "mpath": "0.8.4",
     "mongoose":"5.10.10"
   }
 }
