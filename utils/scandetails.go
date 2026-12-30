@@ -161,6 +161,7 @@ func (sc *ScanDetails) createGitInfoContext(scannedBranch, gitProject string, cl
 	if err != nil {
 		return nil, err
 	}
+	sourceCommit.Tag = getCiTagForCommit(sourceCommit.CommitHash)
 	// Get Source commit details.
 	gitInfo = &xscservices.XscGitInfoContext{
 		Source:        sourceCommit,
